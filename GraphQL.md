@@ -1,4 +1,4 @@
-# Creating a User
+# 1. Creating a User
 
 ## Example
 This example will create a user and returns the fields id and password.
@@ -29,7 +29,7 @@ Example of return:
 }
 ```
 
-# Getting all users
+# 2. Getting all users
 
 ## Example
 
@@ -65,7 +65,7 @@ Example of return:
 }
 ```
 
-# Deleting a user
+# 3. Deleting a user
 
 ## Example
 
@@ -89,7 +89,7 @@ Example of return:
 }
 ```
 
-# Authenticating a User
+# 4. Authenticating a User
 
 ## Example
 
