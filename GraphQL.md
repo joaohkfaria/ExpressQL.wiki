@@ -17,7 +17,7 @@ mutation {
 }
 ```
 
-Will return:
+Example of return:
 ```json
 {
   "data": {
@@ -25,6 +25,42 @@ Will return:
       "id": "59b03e568ce6e41d50459410",
       "password": "$2a$10$mmUyPGv1DJtgLpwG7DULu.tgz0srAxOtrUd3b.fEul9WhG1qTrcce"
     }
+  }
+}
+```
+
+# Getting all users
+
+## Example
+
+The example below, will get id and name from all users:
+```graphql
+{
+  users {
+    id,
+    name
+  }
+}
+```
+
+Example of return:
+```
+{
+  "data": {
+    "users": [
+      {
+        "id": "59b03e568ce6e41d50459410",
+        "name": "Kersul"
+      },
+      {
+        "id": "59b03f158ce6e41d50459411",
+        "name": "John"
+      },
+      {
+        "id": "59b03f198ce6e41d50459412",
+        "name": "Rich"
+      }
+    ]
   }
 }
 ```
