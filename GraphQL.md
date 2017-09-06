@@ -64,3 +64,27 @@ Example of return:
   }
 }
 ```
+
+# Deleting a user
+
+## Example
+
+The example below, will delete user from the given id:
+```graphql
+mutation {
+  deleteUser(id: "59b03f198ce6e41d50459412") {
+    id
+  }
+}
+```
+
+Example of return:
+```json
+{
+  "data": {
+    "deleteUser": {
+      "id": "59b03f198ce6e41d50459412"
+    }
+  }
+}
+```
