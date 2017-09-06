@@ -1,0 +1,6 @@
+1. [Home](https://github.com/joaohkfaria/ExpressQL/wiki)
+2. [GraphQL](https://github.com/joaohkfaria/GrabIt-API/wiki/Instalação-e-Configuração)
+    1. [Creating a User](https://github.com/joaohkfaria/ExpressQL/wiki/GraphQL#1-creating-a-user)
+    2. [Getting all users](https://github.com/joaohkfaria/ExpressQL/wiki/GraphQL#2-getting-all-users)
+    3. [Deleting a user](https://github.com/joaohkfaria/ExpressQL/wiki/GraphQL#3-deleting-a-user)
+    4. [Authenticating a User](https://github.com/joaohkfaria/ExpressQL/wiki/GraphQL#4-authenticating-a-user)
