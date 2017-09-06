@@ -88,3 +88,30 @@ Example of return:
   }
 }
 ```
+
+# Authenticating a User
+
+## Example
+
+The example below we are getting a token for a user:
+```graphql
+mutation {
+  authUser(auth: {
+    email: "kersul@kersul.com",
+    password: "1234"
+  }){
+    token
+  }
+}
+```
+
+Example of return:
+```json
+{
+  "data": {
+    "authUser": {
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjU5YjAzZTU2OGNlNmU0MWQ1MDQ1OTQxMCIsImVtYWlsIjoia2Vyc3VsQGtlcnN1bC5jb20iLCJjcmVhdGVkQXQiOiIyMDE3LTA5LTA2VDIwOjIwOjE4LjYyN1oiLCJpYXQiOjE1MDQ3MjkyMTh9.X_95Rswd56hXKQiCx0rVpL1qCso45QX_WibSUsXz68s"
+    }
+  }
+}
+```
